@@ -1,0 +1,16 @@
+{
+  "name": "bookshop-client",
+  "version": "1.0.0",
+  "description": "Book Shop Client using Node.js with Axios",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["books", "client", "axios"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.3.4"
+  }
+}
