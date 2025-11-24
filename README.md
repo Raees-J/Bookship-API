@@ -145,10 +145,4 @@ npm run test
 - Change the JWT_SECRET in `.env` for production use
 - All passwords are hashed using bcryptjs
 
-## Author
 
-Your Name
-
-## License
-
-ISC
